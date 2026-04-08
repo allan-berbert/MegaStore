@@ -1,5 +1,5 @@
 # MegaStore
-Sistema de Busca Otimizado para Catálogo de Produtos MegaStore
+
 # Sistema de Busca Otimizado para Catálogo de Produtos - MegaStore
 
 ## Descrição do projeto
